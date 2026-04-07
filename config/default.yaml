@@ -1,0 +1,14 @@
+ocr:
+  psm: 6
+  oem: 3
+  min_confidence: 0.4
+
+image:
+  resize: true
+  max_dim: 2000
+  denoise: true
+
+pipeline:
+  max_retries: 3
+  enable_rotation: true
+  debug: true

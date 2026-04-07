@@ -1,0 +1,12 @@
+iou_threshold: 0.7
+
+row_tolerance: 0.5
+column_tolerance: 20
+
+merge_width_factor: 1.8
+
+ocr_conf_threshold: 0.6
+
+empty_cell_threshold: 0.4
+
+structure_confidence_threshold: 0.5

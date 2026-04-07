@@ -1,0 +1,13 @@
+opencv-python
+pytesseract
+pdfplumber
+pymupdf
+pandas
+numpy
+openpyxl
+Pillow
+scikit-image
+scipy
+tqdm
+pyyaml
+shapely
