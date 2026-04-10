@@ -1,89 +1,55 @@
-import os
-from core.ingestion.loader import load_pdf_pages
-from core.preprocessing.image_cleaning import preprocess
-from core.extraction.ocr_extractor import extract_ocr
-from core.extraction.vision_extractor import extract_vision
-from core.extraction.hough_extractor import extract_hough
-from core.extraction.heuristic_extractor import extract_heuristic
-from core.extraction.pdf_extractor import extract_pdf_text
-from core.normalization.unify_cells import unify_cells
-
-from core.matching.matcher import cluster_cells
-from core.consensus.voting import resolve_clusters
-from core.reconstruction.row_builder import group_rows
-from core.reconstruction.column_builder import cluster_columns
-from core.reconstruction.grid_assigner import assign_grid
-from core.reconstruction.merge_handler import detect_merges, compute_spans
-
-from core.validation.validator import validate_table
-from core.retry.retry_engine import retry_pipeline
-from core.export.excel_writer import write_excel
-from core.export.json_exporter import export_json
-
-from utils.logger import log
+import cv2
+from core.ingestion import load_pdf_pages
+from core.preprocess import preprocess
+from core.ocr import run_ocr
+from core.table_detector import detect_tables
+from core.region_extractor import extract_region_table
+from core.excel_writer import export_excel
+from core.page_classifier import is_digital_pdf
+from core.digital_pipeline import run_digital_pipeline
 
 
-def run_pipeline(file_path, page):
+def main(file_path, page="All"):
+
     pages = load_pdf_pages(file_path, page)
     all_pages_tables = {}
 
-    for page_data in pages:
-        page_num = page_data["page_num"]
-        img = page_data["image"]
+    for p in pages:
+        img = p["image"]
+        page_num = p["page_num"] - 1  # 0-based
 
-        log("INFO", f"Processing page {page_num}")
+        print(f"\n--- Page {page_num+1} ---")
 
+        # 🔥 STEP 1: classify
+        if is_digital_pdf(file_path, page_num):
+
+            print("Using DIGITAL pipeline")
+
+            tables = run_digital_pipeline(file_path, page_num)
+
+            all_pages_tables[page_num+1] = tables
+            continue
+
+        print("Using IMAGE pipeline")
+
+        # 🔥 IMAGE PIPELINE
         thresh = preprocess(img)
+        ocr_boxes = run_ocr(img)
 
-        # cells_all = []
-        # cells_all += extract_ocr(img)
-        # cells_all += extract_vision(thresh)
-        # cells_all += extract_hough(img)
-        # cells_all += extract_heuristic(img)
-        # cells_all += extract_pdf_text(file_path, page_num)
+        regions = detect_tables(img, thresh, ocr_boxes)
 
-        raw_cells = []
-        raw_cells += extract_ocr(img)
-        raw_cells += extract_vision(thresh)
-        raw_cells += extract_hough(img)
-        raw_cells += extract_heuristic(img)
-        raw_cells += extract_pdf_text(file_path, page_num)
+        page_tables = []
 
-        cells_all = unify_cells(raw_cells, page_num)
+        for region in regions:
+            table = extract_region_table(img, ocr_boxes, region)
 
+            if table:
+                page_tables.append(table)
 
-        clusters = cluster_cells(cells_all)
-        cells = resolve_clusters(clusters)
+        all_pages_tables[page_num+1] = page_tables
 
-        # rows = group_rows(cells)
-        # col_positions = cluster_columns(cells)
-
-        # table = []
-        # for row in rows:
-        #     table.append([""] * len(col_positions))
-        rows = group_rows(cells)
-        col_positions = cluster_columns(cells)
-
-        table = assign_grid(rows, col_positions)
-
-
-        for cell in cells:
-            distances = [abs(cell["center"][0] - c) for c in col_positions]
-            col_idx = distances.index(min(distances))
-            cell["col"] = col_idx
-
-        detect_merges(cells, col_positions)
-        compute_spans(cells, col_positions)
-
-        if not validate_table(table, cells):
-            table, cells = retry_pipeline(file_path, page_data)
-
-        all_pages_tables[page_num] = [cells]
-
-    write_excel(all_pages_tables, "output.xlsx")
-    export_json(all_pages_tables, "debug.json")
+    export_excel(all_pages_tables)
 
 
 if __name__ == "__main__":
-    file_path = "input/doc-8.pdf"
-    run_pipeline(file_path, "All")
+    main("input/doc-2.pdf", "All")

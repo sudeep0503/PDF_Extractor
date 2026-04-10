@@ -1,0 +1,3846 @@
+{
+  "1": [
+    [
+      {
+        "id": "21e8ba1f-48d6-4ebc-949a-d14632eba1d4",
+        "text": "12",
+        "bbox": [
+          283,
+          185,
+          20,
+          6
+        ],
+        "center": [
+          293,
+          188
+        ],
+        "page": 1,
+        "row": 3,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.46,
+        "sources": [
+          "ocr"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "e270735f-fcd6-4a6f-b749-e381b8f76a6e",
+        "text": "om",
+        "bbox": [
+          392,
+          173,
+          20,
+          28
+        ],
+        "center": [
+          402,
+          187
+        ],
+        "page": 1,
+        "row": 2,
+        "col": 4,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.45,
+        "sources": [
+          "ocr"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "a1ce91f8-5153-423b-aaa2-b62e4e60fb91",
+        "text": "1300-1700",
+        "bbox": [
+          482,
+          185,
+          49,
+          7
+        ],
+        "center": [
+          506,
+          188
+        ],
+        "page": 1,
+        "row": 3,
+        "col": 5,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.57,
+        "sources": [
+          "ocr"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "16be8d73-cf3d-4a1c-a1b0-c69efc33e2fc",
+        "text": "Col",
+        "bbox": [
+          78,
+          198,
+          13,
+          28
+        ],
+        "center": [
+          84,
+          212
+        ],
+        "page": 1,
+        "row": 4,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.53,
+        "sources": [
+          "ocr"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "f8326db3-8f88-45f0-a30c-bab11b85735c",
+        "text": "PCV)",
+        "bbox": [
+          127,
+          198,
+          21,
+          28
+        ],
+        "center": [
+          137,
+          212
+        ],
+        "page": 1,
+        "row": 4,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.69,
+        "sources": [
+          "ocr"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "97c72c1d-a4a3-4b29-b7b7-ecf78e943286",
+        "text": "*",
+        "bbox": [
+          396,
+          209,
+          7,
+          7
+        ],
+        "center": [
+          399,
+          212
+        ],
+        "page": 1,
+        "row": 6,
+        "col": 4,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.41,
+        "sources": [
+          "ocr"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "4a0cef71-5ca5-4cff-8e08-50cb799c66bc",
+        "text": "\u20184090-5000",
+        "bbox": [
+          481,
+          210,
+          50,
+          7
+        ],
+        "center": [
+          506,
+          213
+        ],
+        "page": 1,
+        "row": 6,
+        "col": 5,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.52,
+        "sources": [
+          "ocr"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "4d28ddd0-4eb6-4ac7-a9c2-257d6e634ebd",
+        "text": "(Cotes)",
+        "bbox": [
+          47,
+          221,
+          45,
+          8
+        ],
+        "center": [
+          69,
+          225
+        ],
+        "page": 1,
+        "row": 7,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.5,
+        "sources": [
+          "ocr"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "01a6438e-091b-4b50-959a-829aef132d4a",
+        "text": "aC",
+        "bbox": [
+          47,
+          235,
+          17,
+          6
+        ],
+        "center": [
+          55,
+          238
+        ],
+        "page": 1,
+        "row": 9,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.64,
+        "sources": [
+          "ocr"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "0ce572ab-60d1-451e-9c92-d6bfc55af28e",
+        "text": "Count",
+        "bbox": [
+          67,
+          235,
+          22,
+          6
+        ],
+        "center": [
+          78,
+          238
+        ],
+        "page": 1,
+        "row": 9,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.73,
+        "sources": [
+          "ocr"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "582ca4cc-97ff-4516-9c5e-7eca7e772267",
+        "text": "80",
+        "bbox": [
+          282,
+          234,
+          16,
+          7
+        ],
+        "center": [
+          290,
+          237
+        ],
+        "page": 1,
+        "row": 9,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.44,
+        "sources": [
+          "ocr"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "9db61ed2-fdfc-421a-a8ef-a05ef6c3ace7",
+        "text": "450-550",
+        "bbox": [
+          481,
+          235,
+          41,
+          6
+        ],
+        "center": [
+          501,
+          238
+        ],
+        "page": 1,
+        "row": 9,
+        "col": 5,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.54,
+        "sources": [
+          "ocr"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "96278f92-8751-409a-a3c9-d7f9f7b78bcc",
+        "text": "165",
+        "bbox": [
+          282,
+          284,
+          16,
+          6
+        ],
+        "center": [
+          290,
+          287
+        ],
+        "page": 1,
+        "row": 15,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.6,
+        "sources": [
+          "ocr"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "01399627-c96e-41c9-9a06-58cdc3112d88",
+        "text": "20",
+        "bbox": [
+          282,
+          308,
+          21,
+          7
+        ],
+        "center": [
+          292,
+          311
+        ],
+        "page": 1,
+        "row": 18,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.61,
+        "sources": [
+          "ocr"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "acf7aeb8-cec9-4b45-ae5c-2b2893b792c6",
+        "text": "7700-3200",
+        "bbox": [
+          482,
+          309,
+          49,
+          7
+        ],
+        "center": [
+          506,
+          312
+        ],
+        "page": 1,
+        "row": 18,
+        "col": 5,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.61,
+        "sources": [
+          "ocr"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "3db6eff5-9ff9-48f7-8c41-ab6c6b584731",
+        "text": "oat",
+        "bbox": [
+          392,
+          322,
+          24,
+          28
+        ],
+        "center": [
+          404,
+          336
+        ],
+        "page": 1,
+        "row": 19,
+        "col": 4,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.45,
+        "sources": [
+          "ocr"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "015243ce-ca70-4204-8c38-c1b88e2c88bf",
+        "text": "3150-3450",
+        "bbox": [
+          482,
+          334,
+          49,
+          7
+        ],
+        "center": [
+          506,
+          337
+        ],
+        "page": 1,
+        "row": 21,
+        "col": 5,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.62,
+        "sources": [
+          "ocr"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "e0849660-c348-44b0-bb36-a3a3b3c9783b",
+        "text": "Red",
+        "bbox": [
+          43,
+          346,
+          19,
+          28
+        ],
+        "center": [
+          52,
+          360
+        ],
+        "page": 1,
+        "row": 22,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.89,
+        "sources": [
+          "ocr"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "d8336125-286f-4024-8ca1-0cdf3a707c76",
+        "text": "Ca",
+        "bbox": [
+          66,
+          346,
+          10,
+          28
+        ],
+        "center": [
+          71,
+          360
+        ],
+        "page": 1,
+        "row": 22,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.7,
+        "sources": [
+          "ocr"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "e09066bf-8422-46ff-807f-ec2d737be0fc",
+        "text": "Ditton",
+        "bbox": [
+          82,
+          346,
+          41,
+          28
+        ],
+        "center": [
+          102,
+          360
+        ],
+        "page": 1,
+        "row": 22,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.43,
+        "sources": [
+          "ocr"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "aec57510-d063-4e7c-b62a-63c7555c0a39",
+        "text": "Wit",
+        "bbox": [
+          127,
+          346,
+          19,
+          28
+        ],
+        "center": [
+          136,
+          360
+        ],
+        "page": 1,
+        "row": 22,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.66,
+        "sources": [
+          "ocr"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "7aa6e8ce-2b0e-4eee-bba1-d800b39ff5fc",
+        "text": "ROW)",
+        "bbox": [
+          152,
+          346,
+          27,
+          28
+        ],
+        "center": [
+          165,
+          360
+        ],
+        "page": 1,
+        "row": 22,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.73,
+        "sources": [
+          "ocr"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "b9d49848-6b02-4f37-be11-04802fac1355",
+        "text": "1390",
+        "bbox": [
+          283,
+          346,
+          20,
+          28
+        ],
+        "center": [
+          293,
+          360
+        ],
+        "page": 1,
+        "row": 22,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.61,
+        "sources": [
+          "ocr"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "1ea4c6af-7de0-43f5-a9aa-34883992e01b",
+        "text": "\u2018180-1400",
+        "bbox": [
+          482,
+          359,
+          49,
+          6
+        ],
+        "center": [
+          506,
+          362
+        ],
+        "page": 1,
+        "row": 24,
+        "col": 5,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.49,
+        "sources": [
+          "ocr"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "f5cd1677-e708-4e9c-971d-e13b6f23adac",
+        "text": "Tota",
+        "bbox": [
+          47,
+          383,
+          18,
+          7
+        ],
+        "center": [
+          56,
+          386
+        ],
+        "page": 1,
+        "row": 28,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.62,
+        "sources": [
+          "ocr"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "f3a6cfb4-47ca-49b9-9a19-12efe578ac6c",
+        "text": "Count",
+        "bbox": [
+          110,
+          372,
+          22,
+          28
+        ],
+        "center": [
+          121,
+          386
+        ],
+        "page": 1,
+        "row": 26,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.67,
+        "sources": [
+          "ocr"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "18d72374-b4fa-40ee-8443-cbb99dc54ff7",
+        "text": "(TLC)",
+        "bbox": [
+          134,
+          372,
+          21,
+          28
+        ],
+        "center": [
+          144,
+          386
+        ],
+        "page": 1,
+        "row": 26,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.67,
+        "sources": [
+          "ocr"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "26be5a5d-c8e9-49ad-b25d-79f606d41948",
+        "text": "ear",
+        "bbox": [
+          278,
+          371,
+          20,
+          28
+        ],
+        "center": [
+          288,
+          385
+        ],
+        "page": 1,
+        "row": 26,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.4,
+        "sources": [
+          "ocr"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "3011b252-76fb-4739-841c-c4b92f8e2864",
+        "text": "\u2018400-1000",
+        "bbox": [
+          481,
+          383,
+          45,
+          7
+        ],
+        "center": [
+          503,
+          386
+        ],
+        "page": 1,
+        "row": 26,
+        "col": 5,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.53,
+        "sources": [
+          "ocr"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "e83bfdf3-9c86-4904-8d1e-eab41c9d64fb",
+        "text": "mpedence)",
+        "bbox": [
+          86,
+          394,
+          44,
+          8
+        ],
+        "center": [
+          108,
+          398
+        ],
+        "page": 1,
+        "row": 30,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.41,
+        "sources": [
+          "ocr"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "56501283-4bc5-46c5-b125-4e5ca27e4d55",
+        "text": "Count",
+        "bbox": [
+          137,
+          396,
+          22,
+          28
+        ],
+        "center": [
+          148,
+          410
+        ],
+        "page": 1,
+        "row": 30,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.43,
+        "sources": [
+          "ocr"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "755ac9d8-6e7c-4cde-88a9-e7618b8c2ba4",
+        "text": "\u2018Segmented",
+        "bbox": [
+          46,
+          422,
+          43,
+          9
+        ],
+        "center": [
+          67,
+          426
+        ],
+        "page": 1,
+        "row": 33,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.5,
+        "sources": [
+          "ocr"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "3c58d07a-89e8-48d9-a125-916c2f402da7",
+        "text": "4090-800",
+        "bbox": [
+          482,
+          422,
+          50,
+          7
+        ],
+        "center": [
+          507,
+          425
+        ],
+        "page": 1,
+        "row": 33,
+        "col": 5,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.67,
+        "sources": [
+          "ocr"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "a837a14c-59b3-4ac2-a712-81b55df30e4d",
+        "text": "3190",
+        "bbox": [
+          281,
+          432,
+          21,
+          28
+        ],
+        "center": [
+          291,
+          446
+        ],
+        "page": 1,
+        "row": 35,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.49,
+        "sources": [
+          "ocr"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "447222e3-d9eb-4d9f-a849-6693094f8d6b",
+        "text": "7",
+        "bbox": [
+          281,
+          465,
+          16,
+          7
+        ],
+        "center": [
+          289,
+          468
+        ],
+        "page": 1,
+        "row": 38,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.54,
+        "sources": [
+          "ocr"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "490cd43f-3df6-496e-8a65-bfa85c2d40dd",
+        "text": "200-1000",
+        "bbox": [
+          482,
+          466,
+          45,
+          6
+        ],
+        "center": [
+          504,
+          469
+        ],
+        "page": 1,
+        "row": 38,
+        "col": 5,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.53,
+        "sources": [
+          "ocr"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "5e42c2ae-a207-432e-a16d-78044251fc67",
+        "text": "200",
+        "bbox": [
+          281,
+          475,
+          16,
+          28
+        ],
+        "center": [
+          289,
+          489
+        ],
+        "page": 1,
+        "row": 39,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.75,
+        "sources": [
+          "ocr"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "97052b98-d151-446f-b55c-36be88eaf993",
+        "text": "*",
+        "bbox": [
+          395,
+          487,
+          7,
+          6
+        ],
+        "center": [
+          398,
+          490
+        ],
+        "page": 1,
+        "row": 40,
+        "col": 4,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.66,
+        "sources": [
+          "ocr"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "331d36b1-14ae-4574-ae19-cfeb7a124ea2",
+        "text": "*",
+        "bbox": [
+          395,
+          509,
+          7,
+          6
+        ],
+        "center": [
+          398,
+          512
+        ],
+        "page": 1,
+        "row": 42,
+        "col": 4,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.74,
+        "sources": [
+          "ocr"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "112267ba-7521-4ef7-9c7a-cbf7ff98de14",
+        "text": "\u2018Absolute",
+        "bbox": [
+          46,
+          532,
+          35,
+          7
+        ],
+        "center": [
+          63,
+          535
+        ],
+        "page": 1,
+        "row": 44,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.56,
+        "sources": [
+          "ocr"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "79761578-9122-498c-9fae-cf90d524e9c0",
+        "text": "Count",
+        "bbox": [
+          128,
+          521,
+          26,
+          28
+        ],
+        "center": [
+          141,
+          535
+        ],
+        "page": 1,
+        "row": 43,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.91,
+        "sources": [
+          "ocr"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "656fbba3-847c-4410-85d3-1a0c45652f17",
+        "text": "a7",
+        "bbox": [
+          281,
+          547,
+          16,
+          6
+        ],
+        "center": [
+          289,
+          550
+        ],
+        "page": 1,
+        "row": 45,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.67,
+        "sources": [
+          "ocr"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "2bbfda13-d0cc-49e9-869c-3e134b7700a1",
+        "text": "200-700",
+        "bbox": [
+          482,
+          547,
+          40,
+          7
+        ],
+        "center": [
+          502,
+          550
+        ],
+        "page": 1,
+        "row": 45,
+        "col": 5,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.84,
+        "sources": [
+          "ocr"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "e2e06d91-628e-4658-81cd-e326ba7c8261",
+        "text": "208",
+        "bbox": [
+          281,
+          557,
+          20,
+          28
+        ],
+        "center": [
+          291,
+          571
+        ],
+        "page": 1,
+        "row": 46,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.8,
+        "sources": [
+          "ocr"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "3284946a-2317-4f51-81b0-444ecd04effb",
+        "text": "\u2018oun",
+        "bbox": [
+          390,
+          557,
+          42,
+          28
+        ],
+        "center": [
+          411,
+          571
+        ],
+        "page": 1,
+        "row": 46,
+        "col": 4,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.53,
+        "sources": [
+          "ocr"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "3a7076dd-e975-4882-8e1a-757f11e3777e",
+        "text": "100-200",
+        "bbox": [
+          483,
+          569,
+          39,
+          6
+        ],
+        "center": [
+          502,
+          572
+        ],
+        "page": 1,
+        "row": 46,
+        "col": 5,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.51,
+        "sources": [
+          "ocr"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "798132d4-97be-4327-a0a2-f4e27a778654",
+        "text": "020-400",
+        "bbox": [
+          482,
+          591,
+          40,
+          6
+        ],
+        "center": [
+          502,
+          594
+        ],
+        "page": 1,
+        "row": 48,
+        "col": 5,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.73,
+        "sources": [
+          "ocr"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "19dd491c-3a81-4e95-93ee-7cb3be31b323",
+        "text": "002-050",
+        "bbox": [
+          482,
+          612,
+          40,
+          7
+        ],
+        "center": [
+          502,
+          615
+        ],
+        "page": 1,
+        "row": 50,
+        "col": 5,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.61,
+        "sources": [
+          "ocr"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "3e32d0dc-067b-449d-a2de-71519ddf1a5b",
+        "text": "",
+        "bbox": [
+          40,
+          150,
+          514,
+          499
+        ],
+        "center": [
+          297,
+          399
+        ],
+        "page": 1,
+        "row": 0,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 7,
+        "confidence": 0.6,
+        "sources": [
+          "vision"
+        ],
+        "is_merged": true
+      },
+      {
+        "id": "cc0588f3-e888-4d8d-a708-520c414014be",
+        "text": "",
+        "bbox": [
+          476,
+          304,
+          77,
+          75
+        ],
+        "center": [
+          514,
+          341
+        ],
+        "page": 1,
+        "row": 17,
+        "col": 5,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.6,
+        "sources": [
+          "vision"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "da0b1095-bc33-4061-a23e-9dfb9ba8cc77",
+        "text": "",
+        "bbox": [
+          476,
+          254,
+          77,
+          51
+        ],
+        "center": [
+          514,
+          279
+        ],
+        "page": 1,
+        "row": 11,
+        "col": 5,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.6,
+        "sources": [
+          "vision"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "2dc4fd80-d51c-430e-9368-c132013d9ae4",
+        "text": "",
+        "bbox": [
+          476,
+          230,
+          77,
+          25
+        ],
+        "center": [
+          514,
+          242
+        ],
+        "page": 1,
+        "row": 8,
+        "col": 5,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.6,
+        "sources": [
+          "vision"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "c808b9ed-2fc1-4241-9056-04cad27d3895",
+        "text": "",
+        "bbox": [
+          40,
+          206,
+          513,
+          5
+        ],
+        "center": [
+          296,
+          208
+        ],
+        "page": 1,
+        "row": 5,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 6,
+        "confidence": 0.5,
+        "sources": [
+          "hough"
+        ],
+        "is_merged": true
+      },
+      {
+        "id": "c8cb698d-f30f-4608-a6e8-6e22a72bc32a",
+        "text": "",
+        "bbox": [
+          131,
+          254,
+          422,
+          5
+        ],
+        "center": [
+          342,
+          256
+        ],
+        "page": 1,
+        "row": 11,
+        "col": 3,
+        "row_span": 1,
+        "col_span": 5,
+        "confidence": 0.5,
+        "sources": [
+          "hough"
+        ],
+        "is_merged": true
+      },
+      {
+        "id": "e69b590e-cee4-4dfc-b6d7-e4d3de0f2340",
+        "text": "",
+        "bbox": [
+          40,
+          256,
+          512,
+          5
+        ],
+        "center": [
+          296,
+          258
+        ],
+        "page": 1,
+        "row": 11,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 6,
+        "confidence": 0.5,
+        "sources": [
+          "hough"
+        ],
+        "is_merged": true
+      },
+      {
+        "id": "d128bbbd-d68b-4de3-99f0-adb67a5976eb",
+        "text": "",
+        "bbox": [
+          40,
+          181,
+          513,
+          5
+        ],
+        "center": [
+          296,
+          183
+        ],
+        "page": 1,
+        "row": 2,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 6,
+        "confidence": 0.5,
+        "sources": [
+          "hough"
+        ],
+        "is_merged": true
+      },
+      {
+        "id": "03ecdfd4-8367-40a7-8895-1bdc5bc081d8",
+        "text": "",
+        "bbox": [
+          41,
+          151,
+          510,
+          5
+        ],
+        "center": [
+          296,
+          153
+        ],
+        "page": 1,
+        "row": 0,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 6,
+        "confidence": 0.5,
+        "sources": [
+          "hough"
+        ],
+        "is_merged": true
+      },
+      {
+        "id": "31473481-e903-45ba-99c7-2b15de05e0e3",
+        "text": "",
+        "bbox": [
+          40,
+          305,
+          513,
+          5
+        ],
+        "center": [
+          296,
+          307
+        ],
+        "page": 1,
+        "row": 17,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 6,
+        "confidence": 0.5,
+        "sources": [
+          "hough"
+        ],
+        "is_merged": true
+      },
+      {
+        "id": "4908e7cc-107b-4bd7-bb37-859d43eccc54",
+        "text": "",
+        "bbox": [
+          92,
+          303,
+          460,
+          5
+        ],
+        "center": [
+          322,
+          305
+        ],
+        "page": 1,
+        "row": 17,
+        "col": 3,
+        "row_span": 1,
+        "col_span": 5,
+        "confidence": 0.5,
+        "sources": [
+          "hough"
+        ],
+        "is_merged": true
+      },
+      {
+        "id": "5bcec6fc-3afc-4dac-baf8-7d67e18d36dd",
+        "text": "",
+        "bbox": [
+          40,
+          280,
+          513,
+          5
+        ],
+        "center": [
+          296,
+          282
+        ],
+        "page": 1,
+        "row": 14,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 6,
+        "confidence": 0.5,
+        "sources": [
+          "hough"
+        ],
+        "is_merged": true
+      },
+      {
+        "id": "3dfa6d1a-1c31-47dd-8ce7-3383222153d5",
+        "text": "",
+        "bbox": [
+          41,
+          231,
+          511,
+          5
+        ],
+        "center": [
+          296,
+          233
+        ],
+        "page": 1,
+        "row": 8,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 6,
+        "confidence": 0.5,
+        "sources": [
+          "hough"
+        ],
+        "is_merged": true
+      },
+      {
+        "id": "83098302-2d08-4ada-b507-1877783f12ed",
+        "text": "",
+        "bbox": [
+          40,
+          354,
+          513,
+          5
+        ],
+        "center": [
+          296,
+          356
+        ],
+        "page": 1,
+        "row": 23,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 6,
+        "confidence": 0.5,
+        "sources": [
+          "hough"
+        ],
+        "is_merged": true
+      },
+      {
+        "id": "4bec6bd2-9203-4f80-8d74-04196cedb188",
+        "text": "",
+        "bbox": [
+          84,
+          402,
+          469,
+          5
+        ],
+        "center": [
+          318,
+          404
+        ],
+        "page": 1,
+        "row": 31,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 5,
+        "confidence": 0.5,
+        "sources": [
+          "hough"
+        ],
+        "is_merged": true
+      },
+      {
+        "id": "4e231310-2dac-4873-93c0-83a7252141f5",
+        "text": "",
+        "bbox": [
+          40,
+          330,
+          513,
+          5
+        ],
+        "center": [
+          296,
+          332
+        ],
+        "page": 1,
+        "row": 20,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 6,
+        "confidence": 0.5,
+        "sources": [
+          "hough"
+        ],
+        "is_merged": true
+      },
+      {
+        "id": "f0ea749e-9bb8-49fb-929c-d430c699155d",
+        "text": "",
+        "bbox": [
+          40,
+          328,
+          513,
+          5
+        ],
+        "center": [
+          296,
+          330
+        ],
+        "page": 1,
+        "row": 20,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 6,
+        "confidence": 0.5,
+        "sources": [
+          "hough"
+        ],
+        "is_merged": true
+      },
+      {
+        "id": "c77b0c44-7977-462b-953d-6104bc7657af",
+        "text": "",
+        "bbox": [
+          40,
+          404,
+          513,
+          5
+        ],
+        "center": [
+          296,
+          406
+        ],
+        "page": 1,
+        "row": 31,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 6,
+        "confidence": 0.5,
+        "sources": [
+          "hough"
+        ],
+        "is_merged": true
+      },
+      {
+        "id": "168c1fff-b4d3-4c68-a5c3-c0b4cbc11491",
+        "text": "",
+        "bbox": [
+          89,
+          352,
+          463,
+          5
+        ],
+        "center": [
+          320,
+          354
+        ],
+        "page": 1,
+        "row": 23,
+        "col": 3,
+        "row_span": 1,
+        "col_span": 5,
+        "confidence": 0.5,
+        "sources": [
+          "hough"
+        ],
+        "is_merged": true
+      },
+      {
+        "id": "d40b7fe0-eccd-4043-b006-2a08a0d4119b",
+        "text": "",
+        "bbox": [
+          41,
+          379,
+          510,
+          5
+        ],
+        "center": [
+          296,
+          381
+        ],
+        "page": 1,
+        "row": 27,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 6,
+        "confidence": 0.5,
+        "sources": [
+          "hough"
+        ],
+        "is_merged": true
+      },
+      {
+        "id": "4a0c4ad6-d43a-4c72-8ec6-000572360499",
+        "text": "",
+        "bbox": [
+          40,
+          179,
+          513,
+          5
+        ],
+        "center": [
+          296,
+          181
+        ],
+        "page": 1,
+        "row": 2,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 6,
+        "confidence": 0.5,
+        "sources": [
+          "hough"
+        ],
+        "is_merged": true
+      },
+      {
+        "id": "a2e6a5e8-6b9f-4783-bd56-8382399d0f30",
+        "text": "",
+        "bbox": [
+          127,
+          278,
+          426,
+          5
+        ],
+        "center": [
+          340,
+          280
+        ],
+        "page": 1,
+        "row": 14,
+        "col": 3,
+        "row_span": 1,
+        "col_span": 5,
+        "confidence": 0.5,
+        "sources": [
+          "hough"
+        ],
+        "is_merged": true
+      },
+      {
+        "id": "effd5732-bdfc-46c7-a7a5-3ecfbeb42f3d",
+        "text": "",
+        "bbox": [
+          88,
+          204,
+          465,
+          5
+        ],
+        "center": [
+          320,
+          206
+        ],
+        "page": 1,
+        "row": 5,
+        "col": 3,
+        "row_span": 1,
+        "col_span": 5,
+        "confidence": 0.5,
+        "sources": [
+          "hough"
+        ],
+        "is_merged": true
+      },
+      {
+        "id": "5a1cd028-9025-47ee-819e-251cfbded310",
+        "text": "",
+        "bbox": [
+          127,
+          377,
+          425,
+          5
+        ],
+        "center": [
+          339,
+          379
+        ],
+        "page": 1,
+        "row": 27,
+        "col": 3,
+        "row_span": 1,
+        "col_span": 5,
+        "confidence": 0.5,
+        "sources": [
+          "hough"
+        ],
+        "is_merged": true
+      },
+      {
+        "id": "2907973a-a6a1-48e7-a2b7-d3d93e7a674d",
+        "text": "",
+        "bbox": [
+          40,
+          150,
+          5,
+          498
+        ],
+        "center": [
+          42,
+          399
+        ],
+        "page": 1,
+        "row": 0,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.5,
+        "sources": [
+          "hough"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "fefa9c3e-e482-49fc-ae8f-c5f161570141",
+        "text": "",
+        "bbox": [
+          475,
+          182,
+          5,
+          466
+        ],
+        "center": [
+          477,
+          415
+        ],
+        "page": 1,
+        "row": 0,
+        "col": 5,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.5,
+        "sources": [
+          "hough"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "7342cf75-6008-4e57-8e42-a55f868e9607",
+        "text": "",
+        "bbox": [
+          92,
+          229,
+          459,
+          5
+        ],
+        "center": [
+          321,
+          231
+        ],
+        "page": 1,
+        "row": 8,
+        "col": 3,
+        "row_span": 1,
+        "col_span": 5,
+        "confidence": 0.5,
+        "sources": [
+          "hough"
+        ],
+        "is_merged": true
+      },
+      {
+        "id": "136347f3-94b9-428e-8bad-1fa9679be29d",
+        "text": "",
+        "bbox": [
+          391,
+          182,
+          5,
+          466
+        ],
+        "center": [
+          393,
+          415
+        ],
+        "page": 1,
+        "row": 0,
+        "col": 4,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.5,
+        "sources": [
+          "hough"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "08c9352c-051a-4ff2-813d-637805f22786",
+        "text": "",
+        "bbox": [
+          277,
+          182,
+          5,
+          466
+        ],
+        "center": [
+          279,
+          415
+        ],
+        "page": 1,
+        "row": 0,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.5,
+        "sources": [
+          "hough"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "4d644124-d44e-4ba2-a8f1-7f7474bcd98c",
+        "text": "",
+        "bbox": [
+          552,
+          152,
+          5,
+          496
+        ],
+        "center": [
+          554,
+          400
+        ],
+        "page": 1,
+        "row": 0,
+        "col": 6,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.5,
+        "sources": [
+          "hough"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "b29d77c7-1d07-4578-a22f-9fee7224a591",
+        "text": "",
+        "bbox": [
+          477,
+          182,
+          5,
+          466
+        ],
+        "center": [
+          479,
+          415
+        ],
+        "page": 1,
+        "row": 0,
+        "col": 5,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.5,
+        "sources": [
+          "hough"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "98485402-0d76-47aa-8988-eedf10be8cb9",
+        "text": "",
+        "bbox": [
+          279,
+          182,
+          5,
+          466
+        ],
+        "center": [
+          281,
+          415
+        ],
+        "page": 1,
+        "row": 0,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.5,
+        "sources": [
+          "hough"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "ea205ca4-214b-4d2e-bbf2-954cc249db59",
+        "text": "",
+        "bbox": [
+          393,
+          182,
+          5,
+          466
+        ],
+        "center": [
+          395,
+          415
+        ],
+        "page": 1,
+        "row": 0,
+        "col": 4,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.5,
+        "sources": [
+          "hough"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "4ad02b8f-262e-4eb1-b4d6-55be0b4a665c",
+        "text": "",
+        "bbox": [
+          46,
+          185,
+          5,
+          191
+        ],
+        "center": [
+          48,
+          280
+        ],
+        "page": 1,
+        "row": 3,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.5,
+        "sources": [
+          "hough"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "abe8baad-f71e-41cc-89d4-db63a5222f69",
+        "text": "",
+        "bbox": [
+          51,
+          188,
+          5,
+          441
+        ],
+        "center": [
+          53,
+          408
+        ],
+        "page": 1,
+        "row": 0,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.5,
+        "sources": [
+          "hough"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "5e14e784-135a-411e-9c07-729de55193ea",
+        "text": "",
+        "bbox": [
+          52,
+          186,
+          5,
+          443
+        ],
+        "center": [
+          54,
+          407
+        ],
+        "page": 1,
+        "row": 0,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.5,
+        "sources": [
+          "hough"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "0e40d38f-6a3c-4ee4-babd-697bb165a2c0",
+        "text": "",
+        "bbox": [
+          53,
+          187,
+          5,
+          442
+        ],
+        "center": [
+          55,
+          408
+        ],
+        "page": 1,
+        "row": 0,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.5,
+        "sources": [
+          "hough"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "277621e7-cc2c-4336-ac83-f48fb85f2d98",
+        "text": "",
+        "bbox": [
+          55,
+          187,
+          15,
+          442
+        ],
+        "center": [
+          62,
+          408
+        ],
+        "page": 1,
+        "row": 0,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.5,
+        "sources": [
+          "hough"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "bff7456b-c13c-4b75-8879-4fddc91c4bcf",
+        "text": "",
+        "bbox": [
+          49,
+          389,
+          105,
+          5
+        ],
+        "center": [
+          101,
+          391
+        ],
+        "page": 1,
+        "row": 29,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 2,
+        "confidence": 0.5,
+        "sources": [
+          "hough"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "95d198b4-04bc-4973-98a3-c9735a9a4ed6",
+        "text": "",
+        "bbox": [
+          47,
+          364,
+          128,
+          5
+        ],
+        "center": [
+          111,
+          366
+        ],
+        "page": 1,
+        "row": 25,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 2,
+        "confidence": 0.5,
+        "sources": [
+          "hough"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "754abc43-b8d9-4e3a-83b2-d1b4d7af83f1",
+        "text": "",
+        "bbox": [
+          83,
+          346,
+          5,
+          158
+        ],
+        "center": [
+          85,
+          425
+        ],
+        "page": 1,
+        "row": 0,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.5,
+        "sources": [
+          "hough"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "718ea8a5-9c0e-4d76-9ca2-5ee2f12f6fa3",
+        "text": "",
+        "bbox": [
+          55,
+          202,
+          5,
+          182
+        ],
+        "center": [
+          57,
+          293
+        ],
+        "page": 1,
+        "row": 3,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.5,
+        "sources": [
+          "hough"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "7e1072fb-aae9-4665-a685-946844a91058",
+        "text": "",
+        "bbox": [
+          78,
+          345,
+          5,
+          284
+        ],
+        "center": [
+          80,
+          487
+        ],
+        "page": 1,
+        "row": 0,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.5,
+        "sources": [
+          "hough"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "33b126c6-cc74-4a90-956f-8e1c8355a8aa",
+        "text": "",
+        "bbox": [
+          60,
+          345,
+          5,
+          284
+        ],
+        "center": [
+          62,
+          487
+        ],
+        "page": 1,
+        "row": 0,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.5,
+        "sources": [
+          "hough"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "517e5c51-797e-48a6-87be-6c944f478fd9",
+        "text": "",
+        "bbox": [
+          48,
+          186,
+          5,
+          444
+        ],
+        "center": [
+          50,
+          408
+        ],
+        "page": 1,
+        "row": 0,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.5,
+        "sources": [
+          "hough"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "5b236993-7772-47d7-b5b2-31e1e8d81bca",
+        "text": "",
+        "bbox": [
+          49,
+          339,
+          5,
+          198
+        ],
+        "center": [
+          51,
+          438
+        ],
+        "page": 1,
+        "row": 0,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.5,
+        "sources": [
+          "hough"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "ea1daade-a0f7-4cc7-83f3-dd347a6cf864",
+        "text": "",
+        "bbox": [
+          58,
+          187,
+          7,
+          188
+        ],
+        "center": [
+          61,
+          281
+        ],
+        "page": 1,
+        "row": 3,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.5,
+        "sources": [
+          "hough"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "1e03762f-bf20-4836-820f-088b1428cd24",
+        "text": "",
+        "bbox": [
+          66,
+          321,
+          5,
+          217
+        ],
+        "center": [
+          68,
+          429
+        ],
+        "page": 1,
+        "row": 0,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.5,
+        "sources": [
+          "hough"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "fcaf3a69-88f9-4615-b882-84eece0afcdb",
+        "text": "",
+        "bbox": [
+          72,
+          345,
+          5,
+          284
+        ],
+        "center": [
+          74,
+          487
+        ],
+        "page": 1,
+        "row": 0,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.5,
+        "sources": [
+          "hough"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "ecde5569-44c6-4881-a00f-127d7a98fbac",
+        "text": "",
+        "bbox": [
+          76,
+          371,
+          5,
+          258
+        ],
+        "center": [
+          78,
+          500
+        ],
+        "page": 1,
+        "row": 0,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.5,
+        "sources": [
+          "hough"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "3d715535-1a61-4453-a698-75ba1aac0c43",
+        "text": "",
+        "bbox": [
+          81,
+          346,
+          5,
+          283
+        ],
+        "center": [
+          83,
+          487
+        ],
+        "page": 1,
+        "row": 0,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.5,
+        "sources": [
+          "hough"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "356e4d33-a920-461f-9180-9bfa68647875",
+        "text": "",
+        "bbox": [
+          50,
+          454,
+          5,
+          175
+        ],
+        "center": [
+          52,
+          541
+        ],
+        "page": 1,
+        "row": 37,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.5,
+        "sources": [
+          "hough"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "0f82d0d7-bdd0-435f-a45a-5e823ea834fe",
+        "text": "",
+        "bbox": [
+          86,
+          521,
+          5,
+          108
+        ],
+        "center": [
+          88,
+          575
+        ],
+        "page": 1,
+        "row": 43,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.5,
+        "sources": [
+          "hough"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "837642e2-8d57-4614-94cf-7bd727b490a8",
+        "text": "",
+        "bbox": [
+          46,
+          428,
+          88,
+          5
+        ],
+        "center": [
+          90,
+          430
+        ],
+        "page": 1,
+        "row": 34,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.5,
+        "sources": [
+          "hough"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "b93d4007-24bd-4ed6-bd8c-558a0eb3ae4e",
+        "text": "",
+        "bbox": [
+          91,
+          345,
+          5,
+          66
+        ],
+        "center": [
+          93,
+          378
+        ],
+        "page": 1,
+        "row": 22,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.5,
+        "sources": [
+          "hough"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "68e6d9b8-a9ca-47c2-9ab5-3c7cf775e1f7",
+        "text": "",
+        "bbox": [
+          85,
+          345,
+          5,
+          159
+        ],
+        "center": [
+          87,
+          424
+        ],
+        "page": 1,
+        "row": 0,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.5,
+        "sources": [
+          "hough"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "5e9dfa38-f054-48ee-8f2f-2ae0c6877096",
+        "text": "",
+        "bbox": [
+          71,
+          190,
+          5,
+          64
+        ],
+        "center": [
+          73,
+          222
+        ],
+        "page": 1,
+        "row": 4,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.5,
+        "sources": [
+          "hough"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "a849811f-40e4-4ad4-8498-37c1a0c49d26",
+        "text": "HEMOGRAM",
+        "bbox": [
+          46,
+          158,
+          50,
+          7
+        ],
+        "center": [
+          71,
+          161
+        ],
+        "page": 1,
+        "row": 1,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.5,
+        "sources": [
+          "heuristic"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "76dccdd9-cc47-4915-8126-a32b97888aa2",
+        "text": "Henogktin",
+        "bbox": [
+          47,
+          185,
+          44,
+          9
+        ],
+        "center": [
+          69,
+          189
+        ],
+        "page": 1,
+        "row": 3,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.5,
+        "sources": [
+          "heuristic"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "ef06d2fc-21eb-4111-b472-0466f1ee0124",
+        "text": "(rote)",
+        "bbox": [
+          46,
+          196,
+          49,
+          8
+        ],
+        "center": [
+          70,
+          200
+        ],
+        "page": 1,
+        "row": 4,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.5,
+        "sources": [
+          "heuristic"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "a2c17fb8-9d3e-4413-b1b3-d2df30a0c442",
+        "text": "Paced",
+        "bbox": [
+          47,
+          210,
+          27,
+          7
+        ],
+        "center": [
+          60,
+          213
+        ],
+        "page": 1,
+        "row": 6,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.5,
+        "sources": [
+          "heuristic"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "e92fb00c-2354-4954-9b58-cded4623fa01",
+        "text": "Col",
+        "bbox": [
+          77,
+          210,
+          14,
+          7
+        ],
+        "center": [
+          84,
+          213
+        ],
+        "page": 1,
+        "row": 6,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.5,
+        "sources": [
+          "heuristic"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "ec75bddd-418c-4c36-af38-5f319c5c06b5",
+        "text": "Voime",
+        "bbox": [
+          94,
+          210,
+          28,
+          7
+        ],
+        "center": [
+          108,
+          213
+        ],
+        "page": 1,
+        "row": 6,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.5,
+        "sources": [
+          "heuristic"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "d4f81ee0-9c1c-47df-bb5c-59739108bac2",
+        "text": "PCV)",
+        "bbox": [
+          125,
+          210,
+          23,
+          8
+        ],
+        "center": [
+          136,
+          214
+        ],
+        "page": 1,
+        "row": 6,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.5,
+        "sources": [
+          "heuristic"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "8b366c82-a9ef-4e0e-8673-7895ad5d32c3",
+        "text": "(Cheval",
+        "bbox": [
+          47,
+          245,
+          36,
+          9
+        ],
+        "center": [
+          65,
+          249
+        ],
+        "page": 1,
+        "row": 10,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.5,
+        "sources": [
+          "heuristic"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "260a84f4-0761-489e-9eaf-f323103fb101",
+        "text": "impedance)",
+        "bbox": [
+          86,
+          246,
+          44,
+          8
+        ],
+        "center": [
+          108,
+          250
+        ],
+        "page": 1,
+        "row": 10,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.5,
+        "sources": [
+          "heuristic"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "3b03e1ca-8a39-4317-b2ca-f898319e5f3c",
+        "text": "[ehecicalimpedence)",
+        "bbox": [
+          46,
+          270,
+          84,
+          9
+        ],
+        "center": [
+          88,
+          274
+        ],
+        "page": 1,
+        "row": 13,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.5,
+        "sources": [
+          "heuristic"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "192f6480-5766-4f91-a568-694985545c0d",
+        "text": "Metz",
+        "bbox": [
+          43,
+          272,
+          28,
+          28
+        ],
+        "center": [
+          57,
+          286
+        ],
+        "page": 1,
+        "row": 13,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.5,
+        "sources": [
+          "heuristic"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "ca797102-1012-412d-96ce-c4e32f442b5c",
+        "text": "Ido",
+        "bbox": [
+          80,
+          272,
+          20,
+          28
+        ],
+        "center": [
+          90,
+          286
+        ],
+        "page": 1,
+        "row": 13,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.5,
+        "sources": [
+          "heuristic"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "29b507a2-caf8-438f-a2bc-6c862f5defe7",
+        "text": "(Cateoa)",
+        "bbox": [
+          47,
+          295,
+          45,
+          8
+        ],
+        "center": [
+          69,
+          299
+        ],
+        "page": 1,
+        "row": 16,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.5,
+        "sources": [
+          "heuristic"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "4f4507b1-4dab-4c9d-9167-97d23bfb9fce",
+        "text": "wor",
+        "bbox": [
+          47,
+          309,
+          18,
+          7
+        ],
+        "center": [
+          56,
+          312
+        ],
+        "page": 1,
+        "row": 18,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.5,
+        "sources": [
+          "heuristic"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "36ffdf89-f00e-44ae-a92a-934ccce8d4c8",
+        "text": "(Cobos)",
+        "bbox": [
+          47,
+          319,
+          45,
+          9
+        ],
+        "center": [
+          69,
+          323
+        ],
+        "page": 1,
+        "row": 19,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.5,
+        "sources": [
+          "heuristic"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "9607fd62-99a0-42b5-8780-aea85412a7f9",
+        "text": "(Caine)",
+        "bbox": [
+          46,
+          345,
+          46,
+          8
+        ],
+        "center": [
+          69,
+          349
+        ],
+        "page": 1,
+        "row": 22,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.5,
+        "sources": [
+          "heuristic"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "33c13965-3535-4896-9805-6898c282dcd0",
+        "text": "Ditton",
+        "bbox": [
+          81,
+          359,
+          42,
+          6
+        ],
+        "center": [
+          102,
+          362
+        ],
+        "page": 1,
+        "row": 24,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.5,
+        "sources": [
+          "heuristic"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "287bc4de-6917-461e-a00b-6d8d3591c57e",
+        "text": "Wit",
+        "bbox": [
+          126,
+          359,
+          21,
+          6
+        ],
+        "center": [
+          136,
+          362
+        ],
+        "page": 1,
+        "row": 24,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.5,
+        "sources": [
+          "heuristic"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "4582ede4-1ceb-4b8d-ae21-bfc6500a842b",
+        "text": "ROW)",
+        "bbox": [
+          150,
+          359,
+          25,
+          8
+        ],
+        "center": [
+          162,
+          363
+        ],
+        "page": 1,
+        "row": 24,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.5,
+        "sources": [
+          "heuristic"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "7578761f-ff6a-4ac7-b58a-060eb9f76d67",
+        "text": "(ehectlealimpeaence)",
+        "bbox": [
+          46,
+          369,
+          84,
+          8
+        ],
+        "center": [
+          88,
+          373
+        ],
+        "page": 1,
+        "row": 26,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.5,
+        "sources": [
+          "heuristic"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "f249dd6f-8a07-4ce9-891f-084335474583",
+        "text": "Lautoeye",
+        "bbox": [
+          68,
+          372,
+          38,
+          28
+        ],
+        "center": [
+          87,
+          386
+        ],
+        "page": 1,
+        "row": 26,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.5,
+        "sources": [
+          "heuristic"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "c936f553-e335-4491-8858-7215bd9e6f38",
+        "text": "(\u20achetieal",
+        "bbox": [
+          46,
+          394,
+          37,
+          8
+        ],
+        "center": [
+          64,
+          398
+        ],
+        "page": 1,
+        "row": 30,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.5,
+        "sources": [
+          "heuristic"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "1ea1db47-ad0b-4fff-91cb-15a7016247ee",
+        "text": "\u2018iterenl",
+        "bbox": [
+          46,
+          407,
+          43,
+          7
+        ],
+        "center": [
+          67,
+          410
+        ],
+        "page": 1,
+        "row": 32,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.5,
+        "sources": [
+          "heuristic"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "94813e64-84f4-4a09-8d8d-36ca3b6c4bf6",
+        "text": "Leucocyte",
+        "bbox": [
+          92,
+          408,
+          91,
+          8
+        ],
+        "center": [
+          137,
+          412
+        ],
+        "page": 1,
+        "row": 32,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.5,
+        "sources": [
+          "heuristic"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "65a96eba-6c67-4274-ba53-1527bb068a40",
+        "text": "(DLC)",
+        "bbox": [
+          160,
+          408,
+          23,
+          8
+        ],
+        "center": [
+          171,
+          412
+        ],
+        "page": 1,
+        "row": 32,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.5,
+        "sources": [
+          "heuristic"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "87a8f27f-66ee-4a1a-9dc8-91e99ab63211",
+        "text": "Nevronnds",
+        "bbox": [
+          92,
+          422,
+          43,
+          8
+        ],
+        "center": [
+          113,
+          426
+        ],
+        "page": 1,
+        "row": 33,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.5,
+        "sources": [
+          "heuristic"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "c3efd9e3-0b38-476a-9381-fffddc5b8719",
+        "text": "(Optcalirgecance)",
+        "bbox": [
+          46,
+          433,
+          76,
+          8
+        ],
+        "center": [
+          84,
+          437
+        ],
+        "page": 1,
+        "row": 35,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.5,
+        "sources": [
+          "heuristic"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "b425f159-00bb-48b1-bc27-6902f5d6a95b",
+        "text": "Uymohoopes",
+        "bbox": [
+          46,
+          444,
+          50,
+          8
+        ],
+        "center": [
+          71,
+          448
+        ],
+        "page": 1,
+        "row": 36,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.5,
+        "sources": [
+          "heuristic"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "820c8264-7aa4-4945-b6b2-43d8bf8331be",
+        "text": "{Gptcaltneedance)",
+        "bbox": [
+          46,
+          455,
+          76,
+          8
+        ],
+        "center": [
+          84,
+          459
+        ],
+        "page": 1,
+        "row": 37,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.5,
+        "sources": [
+          "heuristic"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "2b909bce-4d3d-4e11-b23b-05e348da1b6e",
+        "text": "Monooen",
+        "bbox": [
+          47,
+          466,
+          40,
+          8
+        ],
+        "center": [
+          67,
+          470
+        ],
+        "page": 1,
+        "row": 38,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.5,
+        "sources": [
+          "heuristic"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "cc5b8e6e-672c-453e-8d1a-2991a4ea4584",
+        "text": "Optealirgecance)",
+        "bbox": [
+          46,
+          476,
+          76,
+          9
+        ],
+        "center": [
+          84,
+          480
+        ],
+        "page": 1,
+        "row": 39,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.5,
+        "sources": [
+          "heuristic"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "2602bc0d-5f18-4fd8-8ad8-408f3579f6e6",
+        "text": "Eoareshle",
+        "bbox": [
+          47,
+          487,
+          42,
+          8
+        ],
+        "center": [
+          68,
+          491
+        ],
+        "page": 1,
+        "row": 40,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.5,
+        "sources": [
+          "heuristic"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "513d55a3-0e18-4dd5-a0b8-315368c71606",
+        "text": "{Opteairrgeconce)",
+        "bbox": [
+          46,
+          498,
+          76,
+          9
+        ],
+        "center": [
+          84,
+          502
+        ],
+        "page": 1,
+        "row": 41,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.5,
+        "sources": [
+          "heuristic"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "2320ea48-9760-42af-b9a9-582eb41e09ea",
+        "text": "\u2018asopns",
+        "bbox": [
+          46,
+          509,
+          37,
+          8
+        ],
+        "center": [
+          64,
+          513
+        ],
+        "page": 1,
+        "row": 42,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.5,
+        "sources": [
+          "heuristic"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "829b1a1f-6d29-4727-b0c3-0a1980bed1fa",
+        "text": "(CptcaMinpeance)",
+        "bbox": [
+          47,
+          520,
+          75,
+          8
+        ],
+        "center": [
+          84,
+          524
+        ],
+        "page": 1,
+        "row": 43,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.5,
+        "sources": [
+          "heuristic"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "45231fca-ccfe-45bd-b662-ad2f6dffaa55",
+        "text": "Loueoeye",
+        "bbox": [
+          86,
+          521,
+          38,
+          28
+        ],
+        "center": [
+          105,
+          535
+        ],
+        "page": 1,
+        "row": 43,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.5,
+        "sources": [
+          "heuristic"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "6d8b87ef-44b3-409a-a15a-208b8e5bd65d",
+        "text": "Nwoonts",
+        "bbox": [
+          47,
+          547,
+          42,
+          8
+        ],
+        "center": [
+          68,
+          551
+        ],
+        "page": 1,
+        "row": 45,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.5,
+        "sources": [
+          "heuristic"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "e8164c5d-0b5d-4aba-a968-0dc2840af865",
+        "text": "(Cotes)",
+        "bbox": [
+          47,
+          558,
+          45,
+          8
+        ],
+        "center": [
+          69,
+          562
+        ],
+        "page": 1,
+        "row": 46,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.5,
+        "sources": [
+          "heuristic"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "8fb2c99d-419f-48fb-ab26-ddaf24d56f8d",
+        "text": "Lymonocpas",
+        "bbox": [
+          46,
+          569,
+          50,
+          8
+        ],
+        "center": [
+          71,
+          573
+        ],
+        "page": 1,
+        "row": 46,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.5,
+        "sources": [
+          "heuristic"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "9395b646-8b09-4ac6-a9e6-7cc2c5c70aaf",
+        "text": "(Cotes)",
+        "bbox": [
+          47,
+          580,
+          45,
+          8
+        ],
+        "center": [
+          69,
+          584
+        ],
+        "page": 1,
+        "row": 47,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.5,
+        "sources": [
+          "heuristic"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "72b851e0-e3f6-42db-8879-f4ba83a4a1b6",
+        "text": "Noncctes",
+        "bbox": [
+          47,
+          591,
+          40,
+          8
+        ],
+        "center": [
+          67,
+          595
+        ],
+        "page": 1,
+        "row": 48,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.5,
+        "sources": [
+          "heuristic"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "785d5054-53bb-4e23-82b5-98e949edc3e4",
+        "text": "(Cains)",
+        "bbox": [
+          46,
+          601,
+          46,
+          9
+        ],
+        "center": [
+          69,
+          605
+        ],
+        "page": 1,
+        "row": 49,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.5,
+        "sources": [
+          "heuristic"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "f225c36a-0d2a-476d-9e6b-3b5e266f4847",
+        "text": "Eoarests",
+        "bbox": [
+          47,
+          612,
+          42,
+          8
+        ],
+        "center": [
+          68,
+          616
+        ],
+        "page": 1,
+        "row": 50,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.5,
+        "sources": [
+          "heuristic"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "48f83991-423d-4231-83d6-2eef04de3b39",
+        "text": "(Catto)",
+        "bbox": [
+          46,
+          623,
+          46,
+          8
+        ],
+        "center": [
+          69,
+          627
+        ],
+        "page": 1,
+        "row": 51,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.5,
+        "sources": [
+          "heuristic"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "c9fcdb58-6a86-4268-a5e3-c7bbb7d49a4e",
+        "text": "4100",
+        "bbox": [
+          282,
+          209,
+          21,
+          7
+        ],
+        "center": [
+          292,
+          212
+        ],
+        "page": 1,
+        "row": 6,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.5,
+        "sources": [
+          "heuristic"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "9f8addd3-df05-452c-bb62-20eb22d5ba76",
+        "text": "20",
+        "bbox": [
+          282,
+          333,
+          21,
+          7
+        ],
+        "center": [
+          292,
+          336
+        ],
+        "page": 1,
+        "row": 21,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.5,
+        "sources": [
+          "heuristic"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "0cb039b8-a38a-405e-8289-c4dd677917d8",
+        "text": "ear",
+        "bbox": [
+          282,
+          383,
+          16,
+          7
+        ],
+        "center": [
+          290,
+          386
+        ],
+        "page": 1,
+        "row": 26,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.5,
+        "sources": [
+          "heuristic"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "443b34d5-cb90-4ea0-9c41-db735c62a0ca",
+        "text": "3199",
+        "bbox": [
+          281,
+          443,
+          21,
+          7
+        ],
+        "center": [
+          291,
+          446
+        ],
+        "page": 1,
+        "row": 36,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.5,
+        "sources": [
+          "heuristic"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "55bf46da-8711-4b94-be50-b37002454908",
+        "text": "208",
+        "bbox": [
+          281,
+          568,
+          16,
+          7
+        ],
+        "center": [
+          289,
+          571
+        ],
+        "page": 1,
+        "row": 46,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.5,
+        "sources": [
+          "heuristic"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "b8ab3f33-92c4-4cb8-89aa-59a96d5d3da8",
+        "text": "ose",
+        "bbox": [
+          281,
+          590,
+          16,
+          7
+        ],
+        "center": [
+          289,
+          593
+        ],
+        "page": 1,
+        "row": 48,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.5,
+        "sources": [
+          "heuristic"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "48c11fa7-9ccb-4a89-a3b7-394d8af321c0",
+        "text": "eRe",
+        "bbox": [
+          395,
+          465,
+          7,
+          50
+        ],
+        "center": [
+          398,
+          490
+        ],
+        "page": 1,
+        "row": 38,
+        "col": 4,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.5,
+        "sources": [
+          "heuristic"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "9dccccd1-a9a6-40ed-adae-6cd1e45e9a3e",
+        "text": "Re",
+        "bbox": [
+          395,
+          422,
+          7,
+          28
+        ],
+        "center": [
+          398,
+          436
+        ],
+        "page": 1,
+        "row": 33,
+        "col": 4,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.5,
+        "sources": [
+          "heuristic"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "d524765e-de46-4edb-94bd-ee7caabe0aed",
+        "text": "\u2018ron",
+        "bbox": [
+          394,
+          568,
+          38,
+          7
+        ],
+        "center": [
+          413,
+          571
+        ],
+        "page": 1,
+        "row": 46,
+        "col": 4,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.5,
+        "sources": [
+          "heuristic"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "64b4ef86-be9f-4915-91d6-8e238e7f702c",
+        "text": "300-101.00",
+        "bbox": [
+          482,
+          260,
+          54,
+          7
+        ],
+        "center": [
+          509,
+          263
+        ],
+        "page": 1,
+        "row": 12,
+        "col": 5,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.5,
+        "sources": [
+          "heuristic"
+        ],
+        "is_merged": false
+      },
+      {
+        "id": "5e642529-c78d-4882-b59d-3da033d27405",
+        "text": "7100-400",
+        "bbox": [
+          482,
+          444,
+          50,
+          7
+        ],
+        "center": [
+          507,
+          447
+        ],
+        "page": 1,
+        "row": 36,
+        "col": 5,
+        "row_span": 1,
+        "col_span": 1,
+        "confidence": 0.5,
+        "sources": [
+          "heuristic"
+        ],
+        "is_merged": false
+      }
+    ]
+  ]
+}
